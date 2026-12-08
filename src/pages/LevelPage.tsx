@@ -1,6 +1,6 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { FirstMotionStage } from '../components/FirstMotionStage'
-import { HoverLiftCard } from '../components/HoverLiftCard'
+import { Level2Stage } from '../components/Level2Stage'
 import { getLevel, type Level } from '../data/levels'
 
 function QuestOutput({ level }: { level: Level }) {
@@ -8,7 +8,7 @@ function QuestOutput({ level }: { level: Level }) {
     return <FirstMotionStage />
   }
   if (level.id === 2) {
-    return <HoverLiftCard />
+    return <Level2Stage />
   }
   return (
     <div className="empty-stage">
