@@ -7,6 +7,12 @@
   --paper: #f3eee6;
   --paper-2: #e7dfd3;
   --deep: #2a2433;
+  --motion-hover-duration: 300ms;
+  --motion-hover-ease: ease-out;
+  --motion-hover-lift: -4px;
+  --motion-press-lift: -2px;
+  --motion-hover-shadow: 0 12px 28px rgba(42, 36, 51, 0.16);
+  --motion-press-shadow: 0 6px 16px rgba(42, 36, 51, 0.12);
   color: var(--ink);
   background:
     radial-gradient(ellipse 70% 45% at 10% 0%, rgba(196, 92, 38, 0.16), transparent 55%),

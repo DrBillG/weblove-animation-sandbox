@@ -32,7 +32,7 @@ export const levels: Level[] = [
       'Add a press state and keyboard-visible focus ring.',
       'Document timing tokens used so later levels can reuse them.',
     ],
-    status: 'planned',
+    status: 'ready',
   },
   {
     id: 3,

@@ -1,4 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
+import { HoverLiftCard } from '../components/HoverLiftCard'
 import { getLevel } from '../data/levels'
 
 export function LevelPage() {
@@ -30,9 +31,13 @@ export function LevelPage() {
 
       <section className="quest-stage" aria-labelledby="stage-heading">
         <h2 id="stage-heading">Quest output</h2>
-        <div className="empty-stage">
-          <p>Empty stage — drop the Level {level.id} build here when you ship it.</p>
-        </div>
+        {level.id === 2 ? (
+          <HoverLiftCard />
+        ) : (
+          <div className="empty-stage">
+            <p>Empty stage — drop the Level {level.id} build here when you ship it.</p>
+          </div>
+        )}
       </section>
 
       <p className="back-row">

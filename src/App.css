@@ -100,16 +100,26 @@
   padding: 1.25rem 1.2rem 1.35rem;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 0 transparent;
+  will-change: transform;
   transition:
-    transform 200ms ease,
-    border-color 200ms ease,
-    background-color 200ms ease;
+    transform var(--motion-hover-duration) var(--motion-hover-ease),
+    box-shadow var(--motion-hover-duration) var(--motion-hover-ease),
+    border-color var(--motion-hover-duration) var(--motion-hover-ease),
+    background-color var(--motion-hover-duration) var(--motion-hover-ease);
 }
 
-.level-link:hover {
-  transform: translateY(-3px);
+.level-link:hover,
+.level-link:focus-visible {
+  transform: translateY(var(--motion-hover-lift));
   border-color: rgba(196, 92, 38, 0.45);
   background: rgba(255, 255, 255, 0.55);
+  box-shadow: var(--motion-hover-shadow);
+}
+
+.level-link:active {
+  transform: translateY(var(--motion-press-lift));
+  box-shadow: var(--motion-press-shadow);
 }
 
 .level-index {
@@ -170,6 +180,58 @@
   gap: 0.55rem;
   color: var(--ink);
   line-height: 1.45;
+}
+
+.hover-lift {
+  display: grid;
+  justify-items: start;
+  gap: 0.55rem;
+  width: min(100%, 22rem);
+  margin: 0;
+  padding: 1.5rem 1.4rem 1.6rem;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 0.2rem;
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: 0 0 0 transparent;
+  will-change: transform;
+  transition:
+    transform var(--motion-hover-duration) var(--motion-hover-ease),
+    box-shadow var(--motion-hover-duration) var(--motion-hover-ease);
+}
+
+.hover-lift:hover,
+.hover-lift:focus-visible {
+  transform: translateY(var(--motion-hover-lift));
+  box-shadow: var(--motion-hover-shadow);
+}
+
+.hover-lift:active {
+  transform: translateY(var(--motion-press-lift));
+  box-shadow: var(--motion-press-shadow);
+}
+
+.hover-lift-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hover-lift-title {
+  font-family: "Syne", "Avenir Next", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.hover-lift-copy {
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .empty-stage {
