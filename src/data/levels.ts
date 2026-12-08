@@ -19,7 +19,7 @@ export const levels: Level[] = [
       'Refine in-chat: swap the reveal for a rolling-number fake metric.',
       'Deploy the level output and link it from this route.',
     ],
-    status: 'planned',
+    status: 'ready',
   },
   {
     id: 2,
