@@ -1,0 +1,206 @@
+.app-shell {
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem clamp(1.25rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+  background: rgba(243, 238, 230, 0.72);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-family: "Syne", "Avenir Next", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.level-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.level-nav-link {
+  min-width: 2.4rem;
+  padding: 0.35rem 0.55rem;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+  transition: color 180ms ease, border-color 180ms ease;
+}
+
+.level-nav-link:hover,
+.level-nav-link.is-active {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+
+.home,
+.level-page {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 4vw, 3rem) 4rem;
+}
+
+.home-hero {
+  max-width: 18ch;
+  margin-bottom: 2.75rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.home h1,
+.level-page h1 {
+  margin: 0;
+  font-family: "Syne", "Avenir Next", sans-serif;
+  font-size: clamp(3.4rem, 10vw, 5.8rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+}
+
+.lede {
+  margin: 1rem 0 0;
+  max-width: 34rem;
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.level-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.level-link {
+  display: grid;
+  gap: 0.55rem;
+  padding: 1.25rem 1.2rem 1.35rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.35);
+  transition:
+    transform 200ms ease,
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.level-link:hover {
+  transform: translateY(-3px);
+  border-color: rgba(196, 92, 38, 0.45);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.level-index {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.level-title {
+  font-family: "Syne", "Avenir Next", sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.level-quest {
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.level-status {
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--deep);
+}
+
+.quest-plan,
+.quest-stage {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.quest-plan h2,
+.quest-stage h2 {
+  margin: 0 0 0.75rem;
+  font-family: "Syne", "Avenir Next", sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.quest-plan p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.quest-plan ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.55rem;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.empty-stage {
+  min-height: 14rem;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  border: 1px dashed rgba(196, 92, 38, 0.45);
+  background:
+    linear-gradient(135deg, rgba(196, 92, 38, 0.06), transparent 40%),
+    rgba(255, 255, 255, 0.28);
+  text-align: center;
+  color: var(--muted);
+}
+
+.back-row {
+  margin-top: 2.5rem;
+}
+
+.back-row a {
+  font-weight: 650;
+  color: var(--accent);
+}
+
+.back-row a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
