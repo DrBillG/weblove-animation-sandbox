@@ -19,7 +19,7 @@ export const levels: Level[] = [
       'Refine in-chat: swap the reveal for a rolling-number fake metric.',
       'Deploy the level output and link it from this route.',
     ],
-    status: 'planned',
+    status: 'ready',
   },
   {
     id: 2,
@@ -32,7 +32,7 @@ export const levels: Level[] = [
       'Add a press state and keyboard-visible focus ring.',
       'Document timing tokens used so later levels can reuse them.',
     ],
-    status: 'planned',
+    status: 'ready',
   },
   {
     id: 3,
