@@ -1,0 +1,43 @@
+import { Link, Navigate, useParams } from 'react-router-dom'
+import { getLevel } from '../data/levels'
+
+export function LevelPage() {
+  const { slug = '' } = useParams()
+  const level = getLevel(slug)
+
+  if (!level) {
+    return <Navigate to="/" replace />
+  }
+
+  return (
+    <main className="level-page">
+      <p className="eyebrow">Level {level.id}</p>
+      <h1>{level.title}</h1>
+      <p className="lede">{level.quest}</p>
+
+      <section className="quest-plan" aria-labelledby="plan-heading">
+        <h2 id="plan-heading">Quest plan</h2>
+        <p>
+          This route is reserved for Level {level.id}&apos;s main quest output.
+          Build against this checklist, then replace the empty stage below.
+        </p>
+        <ol>
+          {level.plan.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="quest-stage" aria-labelledby="stage-heading">
+        <h2 id="stage-heading">Quest output</h2>
+        <div className="empty-stage">
+          <p>Empty stage — drop the Level {level.id} build here when you ship it.</p>
+        </div>
+      </section>
+
+      <p className="back-row">
+        <Link to="/">← All levels</Link>
+      </p>
+    </main>
+  )
+}
