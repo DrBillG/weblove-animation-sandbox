@@ -1,0 +1,40 @@
+.rive-stage {
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--paper) 88%, white);
+  overflow: hidden;
+}
+
+.rive-stage-bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.rive-stage-bar .is-live {
+  color: #3d7a4a;
+}
+
+.rive-canvas {
+  display: block;
+  width: min(100%, 520px);
+  height: 360px;
+  margin: 0 auto;
+  background: #f7f4ee;
+}
+
+.rive-credit,
+.rive-error {
+  margin: 0;
+  padding: 0.7rem 1.1rem 1rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}

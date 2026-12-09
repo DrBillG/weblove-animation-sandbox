@@ -18,6 +18,11 @@ export function HomePage() {
         <Link to="/bridge">Lottie JSON → this page</Link>
         {' · '}
         <a href="https://live-lottie-export.lovable.app">Lovable publish</a>
+        <br />
+        Four-tool ship:{' '}
+        <Link to="/ship">Veritas landing</Link>
+        {' · '}
+        <Link to="/pipeline">pipeline post</Link>
       </p>
 
       <section className="level-grid" aria-label="Course levels">
