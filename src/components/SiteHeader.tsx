@@ -20,6 +20,14 @@ export function SiteHeader() {
           </NavLink>
         ))}
         <NavLink
+          to="/bridge"
+          className={({ isActive }) =>
+            isActive ? 'level-nav-link is-active' : 'level-nav-link'
+          }
+        >
+          Export
+        </NavLink>
+        <NavLink
           to="/restraint"
           className={({ isActive }) =>
             isActive ? 'level-nav-link is-active' : 'level-nav-link'

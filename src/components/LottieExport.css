@@ -1,0 +1,41 @@
+.lottie-stage {
+  display: flex;
+  flex-direction: column;
+  min-height: 440px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--paper) 88%, white);
+  overflow: hidden;
+}
+
+.lottie-stage-bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.lottie-stage-bar .is-live {
+  color: #3d7a4a;
+}
+
+.lottie-well {
+  flex: 1;
+  min-height: 320px;
+  display: grid;
+  place-items: center;
+}
+
+.lottie-well svg {
+  width: min(280px, 70%) !important;
+  height: auto !important;
+}
+
+.lottie-error {
+  margin: 0 1.1rem 1rem;
+  color: var(--muted);
+}

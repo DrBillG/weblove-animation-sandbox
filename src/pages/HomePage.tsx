@@ -13,6 +13,13 @@ export function HomePage() {
         </p>
       </section>
 
+      <p className="lede">
+        Live export proof:{' '}
+        <Link to="/bridge">Lottie JSON → this page</Link>
+        {' · '}
+        <a href="https://live-lottie-export.lovable.app">Lovable publish</a>
+      </p>
+
       <section className="level-grid" aria-label="Course levels">
         {levels.map((level) => (
           <Link
