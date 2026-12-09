@@ -1,0 +1,320 @@
+.restraint-page {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 4vw, 3rem) 4rem;
+}
+
+.studio-wrap {
+  margin-top: 1.75rem;
+}
+
+.studio-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.studio-toggle {
+  margin: 0;
+  padding: 0.45rem 0.9rem;
+  font: inherit;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid var(--line);
+}
+
+.studio-toggle.is-on {
+  color: var(--ink);
+  border-color: var(--accent);
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.studio-legend {
+  margin: 0;
+  flex: 1 1 16rem;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.studio {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.4rem, 4vw, 2.4rem);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.studio-badge {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid rgba(196, 92, 38, 0.35);
+}
+
+.studio-brand {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.studio h2.studio-title {
+  margin: 0.55rem 0 0;
+  max-width: 14ch;
+  font-family: "Syne", "Avenir Next", sans-serif;
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.studio-lede {
+  margin: 0.85rem 0 0;
+  max-width: 32rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.studio-cta-shell {
+  display: inline-block;
+  margin: 1.25rem 0 0;
+}
+
+.studio-cta {
+  display: inline-block;
+  padding: 0.7rem 1.1rem;
+  font-weight: 700;
+  color: #f7f1e8;
+  background: var(--deep);
+}
+
+.studio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.studio-card-shell {
+  min-width: 0;
+}
+
+.studio-card {
+  display: grid;
+  gap: 0.4rem;
+  height: 100%;
+  padding: 1rem 1rem 1.15rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.studio-card-title {
+  font-family: "Syne", "Avenir Next", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.studio-card-copy {
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.studio-foot {
+  margin: 1.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.studio--calm .studio-badge,
+.studio--calm .studio-brand,
+.studio--calm .studio-title,
+.studio--calm .studio-lede,
+.studio--calm .studio-cta,
+.studio--calm .studio-card {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: studio-enter 420ms var(--motion-stagger-ease) forwards;
+}
+
+.studio--calm .studio-brand {
+  animation-delay: 70ms;
+}
+
+.studio--calm .studio-title {
+  animation-delay: 140ms;
+}
+
+.studio--calm .studio-lede {
+  animation-delay: 210ms;
+}
+
+.studio--calm .studio-cta {
+  animation-delay: 280ms;
+}
+
+.studio--calm .studio-card-shell:nth-child(1) .studio-card {
+  animation-delay: 350ms;
+}
+
+.studio--calm .studio-card-shell:nth-child(2) .studio-card {
+  animation-delay: 420ms;
+}
+
+.studio--calm .studio-card-shell:nth-child(3) .studio-card {
+  animation-delay: 490ms;
+}
+
+.studio--calm .studio-cta-shell,
+.studio--calm .studio-card-shell {
+  transition:
+    transform var(--motion-hover-duration) var(--motion-hover-ease),
+    box-shadow var(--motion-hover-duration) var(--motion-hover-ease);
+}
+
+.studio--calm .studio-cta-shell:hover,
+.studio--calm .studio-cta-shell:focus-within,
+.studio--calm .studio-card-shell:hover,
+.studio--calm .studio-card-shell:focus-within {
+  transform: translateY(var(--motion-hover-lift));
+  box-shadow: var(--motion-hover-shadow);
+}
+
+@keyframes studio-enter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.studio--busy {
+  background:
+    linear-gradient(120deg, #ffe7c2, #ffd0e4, #c8e7ff, #ffe7c2);
+  background-size: 300% 300%;
+  animation: studio-rainbow 3s linear infinite;
+}
+
+.studio--busy .studio-badge {
+  animation: studio-blink 0.7s steps(2, end) infinite;
+}
+
+.studio--busy .studio-brand {
+  animation: studio-wobble 0.9s ease-in-out infinite;
+}
+
+.studio--busy .studio-title {
+  animation: studio-jitter 0.18s linear infinite;
+}
+
+.studio--busy .studio-lede {
+  animation: studio-drift 2.2s ease-in-out infinite alternate;
+}
+
+.studio--busy .studio-cta {
+  animation: studio-pulse 0.85s ease-in-out infinite;
+}
+
+.studio--busy .studio-cta-shell:hover .studio-cta {
+  transform: scale(1.12) rotate(-4deg);
+}
+
+.studio--busy .studio-card-shell:nth-child(1) .studio-card {
+  animation: studio-float 1.4s ease-in-out infinite;
+}
+
+.studio--busy .studio-card-shell:nth-child(2) .studio-card {
+  animation: studio-float 1.7s ease-in-out infinite reverse;
+}
+
+.studio--busy .studio-card-shell:nth-child(3) .studio-card {
+  animation: studio-spin 4s linear infinite;
+}
+
+.studio--busy .studio-cta:hover,
+.studio--busy .studio-card-shell:hover .studio-card {
+  transform: scale(1.12) rotate(-4deg);
+}
+
+@keyframes studio-rainbow {
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes studio-blink {
+  50% {
+    opacity: 0.15;
+  }
+}
+
+@keyframes studio-wobble {
+  50% {
+    transform: translateX(8px) rotate(3deg);
+  }
+}
+
+@keyframes studio-jitter {
+  50% {
+    transform: translate(1px, -1px);
+  }
+}
+
+@keyframes studio-drift {
+  to {
+    transform: translateX(12px);
+  }
+}
+
+@keyframes studio-pulse {
+  50% {
+    transform: scale(1.08);
+    filter: brightness(1.25);
+  }
+}
+
+@keyframes studio-float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes studio-spin {
+  to {
+    transform: rotate(6deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .studio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio--calm .studio-badge,
+  .studio--calm .studio-brand,
+  .studio--calm .studio-title,
+  .studio--calm .studio-lede,
+  .studio--calm .studio-cta,
+  .studio--calm .studio-card {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

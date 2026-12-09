@@ -2,6 +2,7 @@ import { Route, Routes } from 'react-router-dom'
 import { SiteHeader } from './components/SiteHeader'
 import { HomePage } from './pages/HomePage'
 import { LevelPage } from './pages/LevelPage'
+import { RestraintPage } from './pages/RestraintPage'
 import './App.css'
 
 function App() {
@@ -10,6 +11,7 @@ function App() {
       <SiteHeader />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/restraint" element={<RestraintPage />} />
         <Route path="/:slug" element={<LevelPage />} />
       </Routes>
     </div>

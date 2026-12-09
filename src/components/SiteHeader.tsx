@@ -19,6 +19,14 @@ export function SiteHeader() {
             L{level.id}
           </NavLink>
         ))}
+        <NavLink
+          to="/restraint"
+          className={({ isActive }) =>
+            isActive ? 'level-nav-link is-active' : 'level-nav-link'
+          }
+        >
+          Calm
+        </NavLink>
       </nav>
     </header>
   )

@@ -45,7 +45,7 @@ export const levels: Level[] = [
       'Respect prefers-reduced-motion with an instant final state.',
       'Keep the JS bundle lean — prefer CSS where interruption is not needed.',
     ],
-    status: 'planned',
+    status: 'ready',
   },
   {
     id: 4,

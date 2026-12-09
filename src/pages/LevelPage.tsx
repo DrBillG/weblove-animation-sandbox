@@ -1,6 +1,7 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { FirstMotionStage } from '../components/FirstMotionStage'
 import { Level2Stage } from '../components/Level2Stage'
+import { RestraintStudio } from '../components/RestraintStudio'
 import { getLevel, type Level } from '../data/levels'
 
 function QuestOutput({ level }: { level: Level }) {
@@ -10,6 +11,9 @@ function QuestOutput({ level }: { level: Level }) {
   if (level.id === 2) {
     return <Level2Stage />
   }
+  if (level.id === 3) {
+    return <RestraintStudio />
+  }
   return (
     <div className="empty-stage">
       <p>Empty stage — drop the Level {level.id} build here when you ship it.</p>
@@ -18,7 +22,7 @@ function QuestOutput({ level }: { level: Level }) {
 }
 
 function hasQuestOutput(level: Level) {
-  return level.id === 1 || level.id === 2
+  return level.id === 1 || level.id === 2 || level.id === 3
 }
 
 export function LevelPage() {
