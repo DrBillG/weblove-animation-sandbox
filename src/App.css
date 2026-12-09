@@ -414,6 +414,10 @@
   color: var(--muted);
 }
 
+.bridge-spacer {
+  height: 120vh;
+}
+
 .empty-stage {
   min-height: 14rem;
   display: grid;
